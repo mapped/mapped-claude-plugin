@@ -21,17 +21,12 @@ The plugin adds one remote MCP server, `mapped`, with six tools:
 Everything runs as you. The server can read, and through GraphQL mutations
 write, only what your Mapped account is already allowed to.
 
-## Install and sign in
+## Sign in
 
-Install it from the Claude plugin directory, or in Claude Code:
-
-```
-/plugin install mapped --marketplace mapped/mapped-claude-plugin
-```
-
-Then run `/mcp`, select the `mapped` server and choose **Authenticate**. A
-browser window opens for Mapped sign-in; once you approve, the tools above are
-available. **Clear authentication** in the same menu signs you out.
+Open Claude's list of MCP servers, select `mapped` and choose
+**Authenticate**. A browser window opens for Mapped sign-in; once you approve,
+the tools above are available. **Clear authentication** in the same menu signs
+you out.
 
 ## Sign-in and what the plugin sends
 
@@ -43,9 +38,8 @@ available. **Clear authentication** in the same menu signs you out.
   OAuth token. That includes the text of your request, any generated GraphQL
   and its variables, and the tool's result comes back the same way. The server
   calls Mapped's GraphQL API on your behalf and returns the data to Claude.
-- **Nothing else.** The plugin has no hooks, scripts or executables, runs
-  nothing on your machine, and sends data to no destination other than
-  Mapped's servers.
+- **Nothing else.** The plugin contains no code, runs nothing on your
+  machine, and sends data to no destination other than Mapped's servers.
 
 Mapped's [privacy policy](https://www.mapped.com/legal/privacy-policy) and
 [customer agreement](https://www.mapped.com/legal/CustomerAgreement) apply to
